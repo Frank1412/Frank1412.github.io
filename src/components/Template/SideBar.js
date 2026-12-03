@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 import ContactIcons from '../Contact/ContactIcons';
+import ObfuscatedEmail from '../Contact/ObfuscatedEmail';
 
 const { PUBLIC_URL } = process.env; // set automatically from package.json:homepage
 
@@ -14,8 +15,7 @@ const SideBar = () => (
       <header>
         <h2>Shouzhi&nbsp;Fang</h2>
         <p className="name-zh" lang="zh-CN">方首智</p>
-        <p>sfang18 at syr dot edu</p>
-        {/* <p><a href="mailto:frank.kid1412@gmail.com">frank dot kid1412 at gmail dot com</a></p> */}
+        <p><ObfuscatedEmail /></p>
       </header>
       <ContactIcons />
     </section>

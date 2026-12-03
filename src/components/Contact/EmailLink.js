@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import PropTypes from 'prop-types';
 
+import ObfuscatedEmail from './ObfuscatedEmail';
+
 // Validates the first half of an email address.
 const validateText = (text) => {
   // NOTE: Passes RFC 5322 but not tested on google's standard.
@@ -82,10 +84,7 @@ const EmailLink = ({ loopMessage }) => {
       onMouseEnter={() => setIsActive(false)}
       onMouseLeave={() => (idx < messages.length) && setIsActive(true)}
     >
-      <a href={validateText(message) ? `mailto:${message}@mldangelo.com` : ''}>
-        {/* <span>{message}</span> */}
-        <span>sfang18@syr.edu</span>
-      </a>
+      <ObfuscatedEmail />
     </div>
   );
 };

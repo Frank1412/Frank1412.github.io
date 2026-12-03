@@ -4,7 +4,7 @@ import { faInstagram } from '@fortawesome/free-brands-svg-icons/faInstagram';
 import { faLinkedinIn } from '@fortawesome/free-brands-svg-icons/faLinkedinIn';
 import { faAngellist } from '@fortawesome/free-brands-svg-icons/faAngellist';
 import { faTwitter } from '@fortawesome/free-brands-svg-icons/faTwitter';
-import { faEnvelope } from '@fortawesome/free-regular-svg-icons/faEnvelope';
+// import { faEnvelope } from '@fortawesome/free-regular-svg-icons/faEnvelope';
 // See https://fontawesome.com/icons?d=gallery&s=brands,regular&m=free
 // to add other icons.
 
@@ -53,16 +53,13 @@ const data = [
     icon: faTwitter,
     color: '#1DA1F2',
   },
-  {
-    link: 'mailto:sfang18@syr.edu',
-    label: 'Email',
-    icon: faEnvelope,
-    color: '#F76900', // Syracuse orange
-  },
+  // Email link disabled to cut down on harvested spam; the address is shown
+  // as obfuscated text by ObfuscatedEmail instead.
   // {
-  //   link: 'mailto:frank.kid1412@gmail.com',
+  //   link: 'mailto:...',
   //   label: 'Email',
   //   icon: faEnvelope,
+  //   color: '#F76900', // Syracuse orange
   // },
 ];
 

@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 import Main from '../layouts/Main';
+import ObfuscatedEmail from '../components/Contact/ObfuscatedEmail';
 
 const quickLinks = [
   {
@@ -53,7 +54,10 @@ const Index = () => (
             {' '}
             <Link to="/resume">View my resume</Link>
             {' '}
-            or reach me at sfang18 at syr dot edu.
+            or reach me at
+            {' '}
+            <ObfuscatedEmail />
+            .
           </p>
         </aside>
 

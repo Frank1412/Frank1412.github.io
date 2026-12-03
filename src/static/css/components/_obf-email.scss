@@ -1,0 +1,24 @@
+/* Obfuscated email: "@" and "." are drawn as icons, not text */
+
+	.obf-email {
+		white-space: nowrap;
+
+		.obf-email-icon {
+			fill: none;
+			height: 0.95em;
+			margin: 0 0.12em;
+			stroke: currentColor;
+			stroke-linecap: round;
+			stroke-linejoin: round;
+			stroke-width: 2.4;
+			vertical-align: -0.12em;
+			width: 0.95em;
+		}
+
+		.obf-email-dot {
+			fill: currentColor;
+			height: 1em;
+			vertical-align: -0.12em;
+			width: 0.33em;
+		}
+	}
